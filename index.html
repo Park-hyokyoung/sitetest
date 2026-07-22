@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>행정정보 통합관리 기본법 - 조항 검색 시스템</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="badge">시행 2026. 7. 1. | 법률 제99999호</div>
+      <h1>(가상) 행정정보 통합관리 기본법</h1>
+      <p class="subtitle">조항 검색 및 통합 열람 시스템</p>
+    </header>
+
+    <section class="search-section">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="검색할 키워드를 입력하세요 (예: 공동활용, 개인정보, 데이터 표준...)" />
+        <button id="clearBtn" class="clear-btn" aria-label="검색어 초기화">&times;</button>
+      </div>
+      
+      <div class="status-bar">
+        <span class="result-count">현재 표시된 결과: <strong id="resultCount">0</strong>건</span>
+        <span class="total-count">(전체 15개 조항)</span>
+      </div>
+    </section>
+
+    <main>
+      <div id="articlesContainer" class="articles-grid">
+        <!-- 조항 카드가 자바스크립트로 들어옵니다 -->
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <p>검색 결과가 없습니다.</p>
+        <span class="no-results-sub">다른 키워드로 검색해 보세요.</span>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 행정정보 통합관리 기본법 검색 시스템. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
